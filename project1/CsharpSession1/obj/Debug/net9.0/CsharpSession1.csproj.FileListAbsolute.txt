@@ -1,0 +1,14 @@
+C:\Users\Ahad\source\repos\project1\CsharpSession1\bin\Debug\net9.0\CsharpSession1.exe
+C:\Users\Ahad\source\repos\project1\CsharpSession1\bin\Debug\net9.0\CsharpSession1.deps.json
+C:\Users\Ahad\source\repos\project1\CsharpSession1\bin\Debug\net9.0\CsharpSession1.runtimeconfig.json
+C:\Users\Ahad\source\repos\project1\CsharpSession1\bin\Debug\net9.0\CsharpSession1.dll
+C:\Users\Ahad\source\repos\project1\CsharpSession1\bin\Debug\net9.0\CsharpSession1.pdb
+C:\Users\Ahad\source\repos\project1\CsharpSession1\obj\Debug\net9.0\CsharpSession1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ahad\source\repos\project1\CsharpSession1\obj\Debug\net9.0\CsharpSession1.AssemblyInfoInputs.cache
+C:\Users\Ahad\source\repos\project1\CsharpSession1\obj\Debug\net9.0\CsharpSession1.AssemblyInfo.cs
+C:\Users\Ahad\source\repos\project1\CsharpSession1\obj\Debug\net9.0\CsharpSession1.csproj.CoreCompileInputs.cache
+C:\Users\Ahad\source\repos\project1\CsharpSession1\obj\Debug\net9.0\CsharpSession1.dll
+C:\Users\Ahad\source\repos\project1\CsharpSession1\obj\Debug\net9.0\refint\CsharpSession1.dll
+C:\Users\Ahad\source\repos\project1\CsharpSession1\obj\Debug\net9.0\CsharpSession1.pdb
+C:\Users\Ahad\source\repos\project1\CsharpSession1\obj\Debug\net9.0\CsharpSession1.genruntimeconfig.cache
+C:\Users\Ahad\source\repos\project1\CsharpSession1\obj\Debug\net9.0\ref\CsharpSession1.dll
