@@ -7,7 +7,7 @@ namespace CsharpSession1
         static void Main(string[] args)
         {
             // ====================================
-            // Program 1 - Input & Output
+            // Input & Output
             // ====================================
 
             Console.Write("Enter your name: ");
@@ -19,7 +19,7 @@ namespace CsharpSession1
             ////////////////////////////////////////////////////////
 
             // ====================================
-            // Program 2 - Arithmetic Operators
+            //  Arithmetic Operators
             // ====================================
 
             Console.Write("Enter first number: ");
@@ -36,7 +36,7 @@ namespace CsharpSession1
             ////////////////////////////////////////////////////////
 
             // ====================================
-            // Program 3 - If-Else
+            // If-Else
             // ====================================
 
             Console.Write("Enter your degree: ");
